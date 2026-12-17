@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1"><title>KR-SBERT | 달과 고기를 구별하기</title><!-- Begin Jekyll SEO tag v2.8.0 -->
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="KR-SBERT" />
+<meta name="author" content="박수민" />
+<meta property="og:locale" content="ko" />
+<meta name="description" content="한국어 문장 임베딩 모델" />
+<meta property="og:description" content="한국어 문장 임베딩 모델" />
+<link rel="canonical" href="https://suminpark.kr/ko/resources/kr-sbert/" />
+<meta property="og:url" content="https://suminpark.kr/ko/resources/kr-sbert/" />
+<meta property="og:site_name" content="달과 고기를 구별하기" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-17T05:48:01+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="KR-SBERT" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"박수민"},"dateModified":"2026-12-17T05:48:01+00:00","datePublished":"2026-12-17T05:48:01+00:00","description":"한국어 문장 임베딩 모델","headline":"KR-SBERT","mainEntityOfPage":{"@type":"WebPage","@id":"https://suminpark.kr/ko/resources/kr-sbert/"},"url":"https://suminpark.kr/ko/resources/kr-sbert/"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css">
+  <link rel="stylesheet" href="/assets/css/style.css"><link type="application/atom+xml" rel="alternate" href="https://suminpark.kr/feed.xml" title="달과 고기를 구별하기" /><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/research-chrome.css">
+</head>
+<body><header class="site-header"><div class="site-header__inner">
+  <a class="site-header__brand" href="/ko/">달과 고기를 구별하기</a>
+  <nav class="site-header__nav" id="site-menu">
+    <a href="/ko/">홈</a>
+    <a href="/ko/research/">연구</a>
+    <a href="/ko/resources/" aria-current="page">자료</a>
+    <a href="/ko/teaching/">강의</a>
+    <a href="/ko/about/">소개</a>
+  </nav>
+  <a class="site-header__lang" href="/en/resources/" hreflang="en" rel="alternate">English</a>
+  <button class="site-header__toggle" type="button" aria-label="메뉴" aria-controls="site-menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</div></header>
+<script>
+(function () {
+  var hdr = document.querySelector('.site-header');
+  var btn = hdr && hdr.querySelector('.site-header__toggle');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var open = hdr.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
+</script>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">KR-SBERT</h1>
+  </header>
+
+  <div class="post-content">
+    <p><strong>KR-SBERT</strong>는 한국어에 특화된 Sentence-BERT 문장 임베딩 모델입니다. 문장이나 단락을
+<strong>768차원</strong> 밀집 벡터로 변환하여, 문장 간 의미 유사도 계산·의미 기반 검색·문장 군집화
+등에 활용할 수 있습니다. 여기서 소개하는 버전은
+<code class="language-plaintext highlighter-rouge">snunlp/KR-SBERT-V40K-klueNLI-augSTS</code>입니다.</p>
+
+<h2 id="구조와-학습">구조와 학습</h2>
+
+<ul>
+  <li>BERT 인코더(<code class="language-plaintext highlighter-rouge">max_seq_length</code> 128) 위에 <strong>평균 풀링</strong>(mean pooling)을 얹어 768차원 문장
+임베딩을 만듭니다.</li>
+  <li>40K 어휘(V40K) 모델을 기반으로 <strong>KLUE-NLI</strong>와 증강 <strong>STS</strong>(klueNLI-augSTS) 데이터로
+미세조정했습니다.</li>
+</ul>
+
+<h2 id="사용법">사용법</h2>
+
+<p><a href="https://www.sbert.net">sentence-transformers</a>로 간단히 불러와 쓸 수 있습니다.</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">from</span> <span class="nn">sentence_transformers</span> <span class="kn">import</span> <span class="n">SentenceTransformer</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">SentenceTransformer</span><span class="p">(</span><span class="s">'snunlp/KR-SBERT-V40K-klueNLI-augSTS'</span><span class="p">)</span>
+<span class="n">embeddings</span> <span class="o">=</span> <span class="n">model</span><span class="p">.</span><span class="n">encode</span><span class="p">([</span><span class="s">"이것은 예시 문장입니다"</span><span class="p">,</span> <span class="s">"각 문장이 벡터로 변환됩니다"</span><span class="p">])</span>
+<span class="k">print</span><span class="p">(</span><span class="n">embeddings</span><span class="p">)</span>
+</code></pre></div></div>
+
+<h2 id="정보">정보</h2>
+
+<ul>
+  <li><strong>유형</strong>: 문장 임베딩 모델 (Sentence-BERT, 768차원)</li>
+  <li><strong>언어</strong>: 한국어</li>
+  <li><strong>모델</strong>: <a href="https://huggingface.co/snunlp/KR-SBERT-V40K-klueNLI-augSTS">huggingface.co/snunlp/KR-SBERT-V40K-klueNLI-augSTS</a></li>
+  <li><strong>저장소</strong>: <a href="https://github.com/snunlp/KR-SBERT">github.com/snunlp/KR-SBERT</a></li>
+</ul>
+
+<h2 id="인용">인용</h2>
+
+<div class="language-bibtex highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nc">@misc</span><span class="p">{</span><span class="nl">kr-sbert</span><span class="p">,</span>
+  <span class="na">author</span>    <span class="p">=</span> <span class="s">{Park, Suzi and Shin, Hyopil}</span><span class="p">,</span>
+  <span class="na">title</span>     <span class="p">=</span> <span class="s">{KR-SBERT: A Pre-trained Korean-specific Sentence-BERT model}</span><span class="p">,</span>
+  <span class="na">year</span>      <span class="p">=</span> <span class="s">{2021}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{GitHub}</span><span class="p">,</span>
+  <span class="na">journal</span>   <span class="p">=</span> <span class="s">{GitHub repository}</span><span class="p">,</span>
+  <span class="na">url</span>       <span class="p">=</span> <span class="s">{https://github.com/snunlp/KR-SBERT}</span>
+<span class="p">}</span>
+
+<span class="nc">@phdthesis</span><span class="p">{</span><span class="nl">park2021fusion</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Park, Suzi}</span><span class="p">,</span>
+  <span class="na">title</span>  <span class="p">=</span> <span class="s">{Fusion models for news quality prediction: Combining textual features with sentence embeddings}</span><span class="p">,</span>
+  <span class="na">school</span> <span class="p">=</span> <span class="s">{Department of Linguistics, Seoul National University}</span><span class="p">,</span>
+  <span class="na">year</span>   <span class="p">=</span> <span class="s">{2021}</span><span class="p">,</span>
+  <span class="na">type</span>   <span class="p">=</span> <span class="s">{Ph.D. dissertation}</span><span class="p">,</span>
+  <span class="na">url</span>    <span class="p">=</span> <span class="s">{https://s-space.snu.ac.kr/handle/10371/177766}</span><span class="p">,</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+  </div>
+
+</article>
+
+      </div>
+    </main><footer class="site-footer"><div class="site-footer__inner">
+  <div class="site-footer__brand">달과 고기를 구별하기</div>
+  <nav class="site-footer__nav">
+    <a href="/ko/">홈</a>
+    <a href="/ko/research/">연구</a>
+    <a href="/ko/resources/">자료</a>
+    <a href="/ko/teaching/">강의</a>
+    <a href="/ko/about/">소개</a>
+  </nav>
+  <div class="site-footer__meta">
+    © 2026 박수민 · <a href="mailto:mam3b@snu.ac.kr">mam3b@snu.ac.kr</a>
+  </div>
+</div></footer>
+</body>
+
+</html>

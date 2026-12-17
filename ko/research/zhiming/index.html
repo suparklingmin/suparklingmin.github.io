@@ -1,0 +1,356 @@
+<!DOCTYPE html><html lang="ko" data-theme="default">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700;900&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/research-chrome.css">
+  <link rel="stylesheet" href="/assets/css/research.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script><link type="application/atom+xml" rel="alternate" href="https://suminpark.kr/feed.xml" title="달과 고기를 구별하기" /><!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>前四史 속 ‘知名’ — 이름이 알려진다는 것 | 달과 고기를 구별하기</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="前四史 속 ‘知名’ — 이름이 알려진다는 것" />
+<meta name="author" content="박수민" />
+<meta property="og:locale" content="ko" />
+<meta name="description" content="박수민(2026), 「前四史 사관 서술에 나타난 ‘知名’의 분포 양상과 정형구화」를 시각화한 인터랙티브 웹 문서" />
+<meta property="og:description" content="박수민(2026), 「前四史 사관 서술에 나타난 ‘知名’의 분포 양상과 정형구화」를 시각화한 인터랙티브 웹 문서" />
+<link rel="canonical" href="https://suminpark.kr/ko/research/zhiming/" />
+<meta property="og:url" content="https://suminpark.kr/ko/research/zhiming/" />
+<meta property="og:site_name" content="달과 고기를 구별하기" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-17T05:48:01+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="前四史 속 ‘知名’ — 이름이 알려진다는 것" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"박수민"},"dateModified":"2026-12-17T05:48:01+00:00","datePublished":"2026-12-17T05:48:01+00:00","description":"박수민(2026), 「前四史 사관 서술에 나타난 ‘知名’의 분포 양상과 정형구화」를 시각화한 인터랙티브 웹 문서","headline":"前四史 속 ‘知名’ — 이름이 알려진다는 것","mainEntityOfPage":{"@type":"WebPage","@id":"https://suminpark.kr/ko/research/zhiming/"},"url":"https://suminpark.kr/ko/research/zhiming/"}</script>
+<!-- End Jekyll SEO tag -->
+
+</head>
+<body><header class="site-header"><div class="site-header__inner">
+  <a class="site-header__brand" href="/ko/">달과 고기를 구별하기</a>
+  <nav class="site-header__nav" id="site-menu">
+    <a href="/ko/">홈</a>
+    <a href="/ko/research/" aria-current="page">연구</a>
+    <a href="/ko/resources/">자료</a>
+    <a href="/ko/teaching/">강의</a>
+    <a href="/ko/about/">소개</a>
+  </nav>
+  <a class="site-header__lang" href="/en/research/" hreflang="en" rel="alternate">English</a>
+  <button class="site-header__toggle" type="button" aria-label="메뉴" aria-controls="site-menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</div></header>
+<script>
+(function () {
+  var hdr = document.querySelector('.site-header');
+  var btn = hdr && hdr.querySelector('.site-header__toggle');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var open = hdr.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
+</script>
+
+<div id="progress"></div>
+<header class="hero">
+  <div class="reveal in"><div class="badge">논문 시각화</div><div class="word">知名</div>
+    <h1>‘이름이 알려지다’는<br>어떻게 열전의 정형구가 되었나</h1><p class="sub">《史記》·《漢書》·《三國志》·《後漢書》에 나타난 ‘知名’의 용례 <b>173건</b>을 층위별로 나누고,<br> 사관이 직접 서술한 <b>158건</b>의 분포를 따라갑니다.
+</p><p class="cite">박수민 (2026), 「前四史 사관 서술에 나타난 ‘知名’의 분포 양상과 정형구화」, 『中國文學』 129</p>
+  </div>
+  <div class="scrolldown">스크롤<span class="arrow"></span></div>
+</header>
+<nav class="research-nav"><div class="inner">
+  <a href="#intro">들어가며</a>
+  <a href="#data">자료</a>
+  <a href="#syntax">통사</a>
+  <a href="#register">사용역</a>
+  <a href="#env">환경</a>
+  <a href="#summary">정리</a>
+</div></nav><main>
+<section id="intro">
+  <div class="reveal">
+    <p class="kicker">01 · 들어가며</p>
+    <h2>‘知名’에는 <span class="accent">두 가지 뜻</span>이 있다</h2>
+    <p class="lead">‘知名’은 글자 그대로는 ‘이름[名]을 알다[知]’이다. 그런데 한대 이후의 역사서에서는 이름을 아는 사람이 아니라 <b>이름의 주인</b>이 주어가 되어 ‘이름이 알려지다’를 뜻한다.</p>
+
+    <div class="example">
+      <div class="side before">
+        <span class="tag">이름을 알다</span>
+        <div class="orig"><span class="han">男女非有行媒，不相<mark>知名</mark>。</span></div>
+        <p class="gloss">남녀는 중매가 오가지 않았으면 서로 이름을 알지 못한다. 《禮記·曲禮上》</p>
+      </div>
+      <div class="side after">
+        <span class="tag">이름이 알려지다</span>
+        <div class="orig"><span class="han">漢既平七國，乘由是<mark>知名</mark>。</span></div>
+        <p class="gloss">漢이 일곱 제후국을 평정하고 나자 枚乘은 이로 말미암아 이름이 알려졌다. 《漢書·賈鄒枚路傳》</p>
+      </div>
+    </div>
+
+    <p>선행연구는 앞의 동빈구가 굳어져 뒤의 형용사가 되었다고 보았다. 이 연구는 대표 예문 몇 건이 아니라 前四史의 용례 전체를 모아 세 가지를 묻는다.</p>
+    <ul class="sumlist">
+      <li><b>통사적 지위</b> — 前四史에서 ‘知名’은 ‘이름을 알다’라는 동빈구로도 쓰이는가?</li>
+      <li><b>사용역</b> — 관형·명사형 용법의 유무는 편찬 시기로 설명되는가?</li>
+      <li><b>출현 환경</b> — 부정·정도·계기·근거·범위·연령·동배 표현은 어느 문헌에서 처음 문증되는가?</li>
+    </ul>
+  </div>
+</section>
+
+<hr class="hr" />
+
+<section id="data">
+  <div class="reveal">
+    <p class="kicker">02 · 자료와 방법</p>
+    <h2>검색 결과 198건에서 <span class="accent">서술 층위 158건</span>까지</h2>
+    <p class="lead">하나의 역사서는 동질적인 텍스트가 아니다. 앞선 사서를 옮겨 실은 문장도 있고, 등장인물의 말이나 상소문을 인용한 문장도 있다. 그래서 용례마다 층위를 가려낸 뒤 사관 자신의 서술만 비교했다.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="n" data-count="198">0</div><div class="l">검색된 용례</div></div>
+      <div class="stat"><div class="n" data-count="173">0</div><div class="l">前四史의 용례</div></div>
+      <div class="stat"><div class="n" data-count="158">0</div><div class="l">사관 서술 층위</div></div>
+    </div>
+
+    <div class="method">
+      <dl>
+        <dt>198건</dt><dd>Chinese Text Project의 선진·양한 부문(114건)과 《三國志》(84건)에서 검색한 문자열 ‘知名’.</dd>
+        <dt>187건</dt><dd>‘知名’ 두 글자가 하나의 구성성분을 이루는 경우. 절 경계에 걸친 사례 등 9건과 ‘智名’의 통가자 2건을 제외.</dd>
+        <dt>173건</dt><dd>그 가운데 前四史에 나타난 것. 《史記》 6건, 《漢書》 21건, 《後漢書》 64건, 《三國志》 82건.</dd>
+        <dt>168건</dt><dd>앞선 문헌을 글자 그대로 옮긴 축자 전재 5건을 제외.</dd>
+        <dt>158건</dt><dd>인물의 발화·상소·사령 등 발화·인용 층위 10건을 제외한 사관의 서술. 술어 145건, 관형 8건, 명사형 5건.</dd>
+      </dl>
+    </div>
+    <div class="note">📌 <b>성립 연대:</b> 서술 대상 시대가 아니라 텍스트가 성립된 시점을 기준으로 삼았다. 《漢書》는 후한, 《三國志》 본문(陳志)은 서진, 《後漢書》는 남조 송의 문헌이다. 裴松之의 注(裴注)는 인용된 문헌마다 성립 시기를 따로 매겼다.</div>
+  </div>
+</section>
+
+<hr class="hr" />
+
+<section id="syntax">
+  <div class="reveal">
+    <p class="kicker">03 · 통사적 지위</p>
+    <h2>사관 서술에는 <span class="accent">동빈구가 없다</span></h2>
+    <p class="lead">사관 서술에서 술어로 쓰인 145건은 모두 주어가 이름을 아는 사람이 아니라 이름의 주인이다. 前四史 전체에서 ‘이름을 알다’의 동빈구는 발화·인용 층위의 한 건(‘覩物知名’)뿐이다.</p>
+
+    <div class="quote">
+      <span class="yr">《史記·刺客列傳》</span>
+      <div class="orig"><span class="han">豫讓者，晉人也，故嘗事范氏及中行氏，而無所<mark>知名</mark>。</span></div>
+      <div class="gloss">豫讓은 晉나라 사람으로, 일찍이 范氏와 中行氏를 섬겼으나 이름이 알려진 바가 없었다.</div>
+    </div>
+
+    <p>선행연구는 이 ‘無所知名’을 ‘아무도 그의 이름을 알지 못했다’로 풀어 동빈구의 예로 들었다. 그러나 ‘所’는 동작의 주체를 가리키지 못하고, ‘無所’ 뒤의 동사가 목적어를 갖춘 구문에서는 문장의 주어가 곧 그 동사구의 주어다. ‘博學而無所成名’(《論語·子罕》)에서 이름을 이루는 사람이 孔子이듯, 여기서 ‘知名’의 주어는 豫讓이고 그는 이름의 주인이다.</p>
+
+    <h3>두 ‘知名’은 서로 다른 구성이다</h3>
+    <div class="vs">
+      <div class="pole a">
+        <div class="tag" style="background:var(--accent2-soft);color:var(--accent2)">동빈구 ‘知名’</div>
+        <p>‘名’은 <b>명칭</b>(특정한 사물·사람의 이름)이고 ‘知’의 목적어다. 주어는 이름을 아는 주체. ‘相知姓名’·‘莫知名姓’과 한 계열을 이룬다. 정도·범위 표현과 함께 쓰인 예가 없다.</p>
+      </div>
+      <div class="arrowmid">vs</div>
+      <div class="pole b">
+        <div class="tag" style="background:var(--accent-soft);color:var(--accent)">술어 ‘知名’</div>
+        <p>‘名’은 <b>명성</b>이고 ‘知’의 수사(受事)다. 주어는 이름의 주인. ‘有名’·‘成名’·‘齊名’과 한 계열을 이룬다. ‘最’·‘益’, ‘當世’·‘於世’ 등과 함께 쓰인다.</p>
+      </div>
+    </div>
+    <div class="callout"><b>가설:</b> 술어 ‘知名’은 동빈구가 굳어진 것이 아니라, 명성을 뜻하는 ‘名’을 수사 주어로 둔 구성에서 따로 생겨났다.</div>
+    <p>자료 안에서 두 구성은 선후 관계가 아니라 공존 관계에 있고, 한쪽이 다른 쪽으로 재분석되었다면 기대할 중간 단계가 187건 가운데 한 건도 없으며, 가장 이른 술어 용례가 이미 수사주어 구성의 모습을 온전히 갖추고 있다.</p>
+    <div class="warn"><b>한계:</b> 동빈구 용례는 자료 전체에서 5건뿐이다. 위의 세 가지 사실은 가설에 어긋나는 자료가 없다는 것이지 가설을 확정해 주는 것은 아니다.</div>
+  </div>
+</section>
+
+<hr class="hr" />
+
+<section id="register">
+  <div class="reveal">
+    <p class="kicker">04 · 사용역</p>
+    <h2>관형 용법은 <span class="accent">늦게 생긴 것이 아니다</span></h2>
+    <p class="lead">‘知名士’처럼 명사를 꾸미는 관형 용법은 前四史 본문의 사관 서술에서 가장 늦게 편찬된 《後漢書》에만 나타난다. 그렇다고 이것을 통시적 변화의 지표로 삼을 수는 없다.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="n" data-count="0">0</div><div class="l">《史記》·《漢書》·陳志</div></div>
+      <div class="stat"><div class="n" data-count="8">0</div><div class="l">裴注 (관형 3 · 명사형 5)</div></div>
+      <div class="stat"><div class="n" data-count="5">0</div><div class="l">《後漢書》 (관형 5)</div></div>
+    </div>
+    <p class="cap">사관 서술 층위의 관형·명사형 용법 13건</p>
+
+    <ul class="sumlist">
+      <li>서술 층위 밖에서는 이미 양한 시대에 보인다. 《史記》의 ‘知名諸侯’는 應高의 발언에, 《漢書》의 ‘以知名’은 賈捐之의 奏文에 들어 있다.</li>
+      <li>裴注의 8건은 모두 陳壽와 같거나 앞선 시기의 문헌(《英雄記》·《典略》·《傅子》·《江表傳》 등)에서 나왔고, 동진유송 시기 인용 문헌의 20건은 모두 술어다.</li>
+      <li>裴注 안에서 관형·명사형은 紀傳體 역사서 바깥의 雜史·雜傳류에만 나타난다.</li>
+      <li>《史記》의 사관 서술에서 동의어 ‘有名’은 이미 ‘天下有名之士’처럼 관형 위치에 쓰였다.</li>
+    </ul>
+
+    <div class="quote">
+      <span class="yr">《後漢書·張曹鄭列傳》</span>
+      <div class="orig"><span class="han">選辟掾史，皆<mark>知名</mark>大儒。</span></div>
+      <div class="gloss">가려 뽑아 부른 掾史는 모두 이름이 알려진 큰 유학자였다.</div>
+    </div>
+    <p>《後漢書》와 裴注의 ‘知名(之)士’는 입전된 인물이 아니라 그가 교유하거나 辟召·천거한 주변 인물을 가리킨다. 명성 있는 인물을 고관이 불러 쓰던 후한의 選擧 관행과 이어 볼 수 있는 대목이다.</p>
+  </div>
+</section>
+
+<hr class="hr" />
+
+<section id="env" class="wide">
+  <div class="reveal">
+    <p class="kicker">05 · 출현 환경</p>
+    <h2>문헌마다 <span class="accent">함께 쓰이는 말</span>이 다르다</h2>
+    <p class="lead">술어 145건을 문헌의 성립 순서대로 놓으면, 《史記》는 부정문, 《漢書》는 긍정문과 정도·계기 표현, 《三國志》는 연령 표현이 두드러진다. 그런데 가장 늦은 《後漢書》에서 연령 표현은 오히려 드물다.</p>
+
+    <div class="tastes" id="envChips">
+      <span class="tchip on" data-key="all">전체</span>
+      <span class="tchip" data-key="neg">부정 <span class="cnt">未·無·亡</span></span>
+      <span class="tchip" data-key="deg">정도 <span class="cnt">最·益</span></span>
+      <span class="tchip" data-key="occ">계기 <span class="cnt">由是</span></span>
+      <span class="tchip" data-key="basis">근거 <span class="cnt">以X</span></span>
+      <span class="tchip" data-key="scope">범위 <span class="cnt">當世</span></span>
+      <span class="tchip" data-key="age">연령 <span class="cnt">少·弱冠</span></span>
+    </div>
+    <div class="chartcard">
+      <h3>문헌별 공기 요소의 비율 (%)</h3>
+      <p class="cap">서술 층위 술어 145건 · 괄호 안은 문헌별 술어 건수 · 논문 〈표 6〉~〈표 9〉 · 위의 항목을 누르면 하나씩 볼 수 있습니다</p>
+      <div class="chartwrap"><canvas id="envChart" height="130"></canvas></div>
+    </div>
+  </div>
+
+  <div class="reveal">
+    <h3>《史記》 — 아직 이름이 알려지지 않은 시절</h3>
+    <div class="quote">
+      <span class="yr">《史記·衛將軍驃騎列傳》</span>
+      <div class="orig"><span class="han">青時給事建章，未<mark>知名</mark>。</span></div>
+      <div class="gloss">衛青은 당시 建章宮에서 일하고 있었는데 아직 이름이 알려지지 않았다.</div>
+    </div>
+    <p>《史記》의 사관 서술 5건은 모두 부정문이다(‘未知名’·‘無所知名’·‘未得知名’). 긍정의 명성 서술은 ‘有名於楚’처럼 ‘有名’이 맡았다. 네 인물(豫讓·韓信·張釋之·衛青) 모두 이 서술 뒤에 누군가에게 인정받거나 발탁되는 일화가 이어진다.</p>
+
+    <h3>《漢書》 — 비교하고 한정할 수 있는 속성</h3>
+    <div class="quote">
+      <span class="yr">《漢書·楚元王傳》</span>
+      <div class="orig"><span class="han">少子歆，最<mark>知名</mark>。</span></div>
+      <div class="gloss">막내 歆이 가장 이름이 알려졌다.</div>
+    </div>
+    <p>15건 중 13건이 긍정문이다. ‘最’로 정도를 견주고, ‘由是’로 계기를, ‘以X’로 근거를, ‘當世’로 범위를 밝히는 쓰임이 사관 서술 가운데 여기서 처음 문증된다. 類傳의 끝에서는 ‘此其知名者也’로 이름이 알려진 이들이 기록에 올랐음을 표시한다.</p>
+
+    <h3>《三國志》 — 젊어서, 누구와 나란히</h3>
+    <div class="quote">
+      <span class="yr">《三國志·魏書·胡質傳》</span>
+      <div class="orig"><span class="han">少與蔣濟、朱績俱<mark>知名</mark>於江、淮間，仕州郡。</span></div>
+      <div class="gloss">젊어서 蔣濟·朱績과 함께 江·淮 일대에서 나란히 이름이 알려졌고, 州와 郡에서 벼슬했다.</div>
+    </div>
+    <p>陳志의 29건은 모두 긍정문이고, 절반이 넘는 15건이 ‘少’·‘弱冠’과 함께 쓰였다. ‘與X俱/並知名’으로 같은 郡·州의 인물이나 친족을 나란히 일컫는 동배 구문도 7건 있으며, ‘少知名’ 세 글자만으로 이루어진 구가 陳志에 5건, 裴注에 6건이다.</p>
+
+    <h3>《後漢書》 — 편찬 순서는 변화의 순서가 아니다</h3>
+    <div class="stats">
+      <div class="stat"><div class="n">15<small style="font-size:.5em"> / 29</small></div><div class="l">陳志 (약 51.7%)</div></div>
+      <div class="stat"><div class="n">12<small style="font-size:.5em"> / 39</small></div><div class="l">裴注 (약 30.8%)</div></div>
+      <div class="stat"><div class="n">4<small style="font-size:.5em"> / 57</small></div><div class="l">《後漢書》 (약 7.0%)</div></div>
+    </div>
+    <p class="cap">연령 표현과 함께 쓰인 술어 ‘知名’</p>
+    <p>《後漢書》는 용례가 가장 많고 근거 표현도 가장 다양하지만, 연령 표현은 ‘少’ 4건뿐이다. 서술 대상을 陳志와 겹치는 桓帝 이후의 인물로 좁혀도 36건 중 4건(약 11.1%)에 그친다. 문헌 사이의 차이에는 서술 대상 시대뿐 아니라 편찬자의 서술 목적과 서술 방식이 함께 관여한다.</p>
+    <div class="callout"><b>해석:</b> 연령·동배 표현이 열전 서두의 정형구로 굳은 것은, 후한 말 이후 명성이 選擧·淸議·門閥의 질서 속에서 공인되고 기록되는 자격으로 바뀌어 간 사정과 맞물린다.</div>
+  </div>
+</section>
+
+<hr class="hr" />
+
+<section id="summary">
+  <div class="reveal">
+    <p class="kicker">06 · 정리</p>
+    <h2>요약과 한계</h2>
+    <ul class="sumlist">
+      <li>前四史의 사관 서술에는 ‘이름을 알다’의 동빈구가 없다. 《史記》의 ‘無所知名’도 이름의 주인을 주어로 하는 술어다.</li>
+      <li>관형 용법은 본문 서술 층위에서 《後漢書》에만 나타나지만 다른 사용역에는 이미 있었으므로, 그 유무를 곧바로 통시적 변화의 지표로 삼을 수 없다.</li>
+      <li>‘知名’은 《史記》에서 부정문에만 쓰였고, 긍정문과 정도·계기·근거·범위 표현은 《漢書》에서, 연령·동배 표현은 3세기 이후의 문헌에서 처음 문증된다.</li>
+      <li>그러나 문헌의 편찬 순서를 곧 변화의 방향으로 볼 수는 없다.</li>
+    </ul>
+    <div class="warn"><b>한계:</b> 《史記》와 《漢書》의 서술 층위 용례는 각각 5건과 15건에 그친다. 전재 여부는 현존 문헌으로만 판정했고, 주석은 복수 주석자의 교차 검증을 거치지 못했다. 자료가 역사서에 편중되어 있어, 《世說新語》 등 육조 문헌과 ‘有名’·‘成名’·‘齊名’의 분포는 후속 과제로 남는다.</div>
+    <p class="refs">박수민 (2026), 「前四史 사관 서술에 나타난 ‘知名’의 분포 양상과 정형구화」, 『中國文學』 129, 319–352. <a href="https://doi.org/10.21192/scll.129..202611.014">https://doi.org/10.21192/scll.129..202611.014</a><br />
+    용례 198건의 주석 자료: <a href="https://github.com/suparklingmin/sishi-zhiming">github.com/suparklingmin/sishi-zhiming</a></p>
+  </div>
+</section>
+
+<script>
+  // 문헌별 서술 층위 술어 건수와 공기 요소 건수 (논문 〈표 3〉, 〈표 6〉~〈표 9〉)
+  (function () {
+    if (!window.Chart) return;
+    var texts  = ['史記', '漢書', '三國志 陳志', '三國志 裴注', '後漢書'];
+    var totals = [5, 15, 29, 39, 57];
+    var css = getComputedStyle(document.documentElement);
+    function v(name, fallback) { return (css.getPropertyValue(name) || '').trim() || fallback; }
+    var series = [
+      { key: 'neg',   label: '부정',  counts: [5, 2, 0, 2, 2],    color: v('--ink2', '#5b5147') },
+      { key: 'deg',   label: '정도',  counts: [0, 3, 1, 2, 7],    color: v('--accent-soft', '#e8c987') },
+      { key: 'occ',   label: '계기',  counts: [0, 3, 2, 6, 13],   color: v('--accent', '#9a6510') },
+      { key: 'basis', label: '근거',  counts: [0, 1, 3, 6, 10],   color: v('--accent2-soft', '#bcd0c6') },
+      { key: 'scope', label: '범위',  counts: [0, 2, 4, 5, 6],    color: v('--accent2', '#6f8f80') },
+      { key: 'age',   label: '연령',  counts: [0, 0, 15, 12, 4],  color: v('--ok', '#3d7a52') }
+    ];
+    var datasets = series.map(function (s) {
+      return {
+        key: s.key,
+        label: s.label,
+        counts: s.counts,
+        data: s.counts.map(function (c, i) { return Math.round(c / totals[i] * 1000) / 10; }),
+        backgroundColor: s.color,
+        borderRadius: 4
+      };
+    });
+    var chart = new Chart(document.getElementById('envChart'), {
+      type: 'bar',
+      data: {
+        labels: texts.map(function (t, i) { return t + ' (' + totals[i] + ')'; }),
+        datasets: datasets
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { position: 'bottom' },
+          tooltip: {
+            callbacks: {
+              label: function (ctx) {
+                var n = ctx.dataset.counts[ctx.dataIndex];
+                return ctx.dataset.label + ': ' + n + '건 / ' + totals[ctx.dataIndex] + '건 (' + ctx.parsed.y + '%)';
+              }
+            }
+          }
+        },
+        scales: {
+          y: { beginAtZero: true, max: 100, ticks: { callback: function (val) { return val + '%'; } } }
+        }
+      }
+    });
+    var chips = document.querySelectorAll('#envChips .tchip');
+    Array.prototype.forEach.call(chips, function (chip) {
+      chip.style.cursor = 'pointer';
+      chip.addEventListener('click', function () {
+        var key = chip.getAttribute('data-key');
+        Array.prototype.forEach.call(chips, function (c) { c.classList.toggle('on', c === chip); });
+        chart.data.datasets.forEach(function (ds, i) {
+          chart.setDatasetVisibility(i, key === 'all' || ds.key === key);
+        });
+        chart.update();
+      });
+    });
+  })();
+</script>
+
+
+</main>
+<footer class="research-footer">박수민 (2026), 「前四史 사관 서술에 나타난 ‘知名’의 분포 양상과 정형구화」, 『中國文學』 129, 319–352 · <a href="https://doi.org/10.21192/scll.129..202611.014">DOI</a><br> 용례 주석 자료: <a href="https://github.com/suparklingmin/sishi-zhiming">github.com/suparklingmin/sishi-zhiming</a><br> 이 페이지는 논문 내용을 시각화한 비공식 인터랙티브 문서입니다.
+
+  <a class="home-link" href="/">← 달과 고기를 구별하기 홈으로</a>
+</footer><footer class="site-footer"><div class="site-footer__inner">
+  <div class="site-footer__brand">달과 고기를 구별하기</div>
+  <nav class="site-footer__nav">
+    <a href="/ko/">홈</a>
+    <a href="/ko/research/">연구</a>
+    <a href="/ko/resources/">자료</a>
+    <a href="/ko/teaching/">강의</a>
+    <a href="/ko/about/">소개</a>
+  </nav>
+  <div class="site-footer__meta">
+    © 2026 박수민 · <a href="mailto:mam3b@snu.ac.kr">mam3b@snu.ac.kr</a>
+  </div>
+</div></footer>
+
+<script src="/assets/js/research.js"></script>
+</body>
+</html>

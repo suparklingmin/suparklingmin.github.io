@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1"><title>KOSAC Lexicon | 달과 고기를 구별하기</title><!-- Begin Jekyll SEO tag v2.8.0 -->
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="KOSAC Lexicon" />
+<meta name="author" content="박수민" />
+<meta property="og:locale" content="ko" />
+<meta name="description" content="KOSAC 코퍼스에서 도출한 형태소 N-그램 한국어 감정 사전" />
+<meta property="og:description" content="KOSAC 코퍼스에서 도출한 형태소 N-그램 한국어 감정 사전" />
+<link rel="canonical" href="https://suminpark.kr/ko/resources/kosac/" />
+<meta property="og:url" content="https://suminpark.kr/ko/resources/kosac/" />
+<meta property="og:site_name" content="달과 고기를 구별하기" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-17T05:48:01+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="KOSAC Lexicon" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"박수민"},"dateModified":"2026-12-17T05:48:01+00:00","datePublished":"2026-12-17T05:48:01+00:00","description":"KOSAC 코퍼스에서 도출한 형태소 N-그램 한국어 감정 사전","headline":"KOSAC Lexicon","mainEntityOfPage":{"@type":"WebPage","@id":"https://suminpark.kr/ko/resources/kosac/"},"url":"https://suminpark.kr/ko/resources/kosac/"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css">
+  <link rel="stylesheet" href="/assets/css/style.css"><link type="application/atom+xml" rel="alternate" href="https://suminpark.kr/feed.xml" title="달과 고기를 구별하기" /><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/research-chrome.css">
+</head>
+<body><header class="site-header"><div class="site-header__inner">
+  <a class="site-header__brand" href="/ko/">달과 고기를 구별하기</a>
+  <nav class="site-header__nav" id="site-menu">
+    <a href="/ko/">홈</a>
+    <a href="/ko/research/">연구</a>
+    <a href="/ko/resources/" aria-current="page">자료</a>
+    <a href="/ko/teaching/">강의</a>
+    <a href="/ko/about/">소개</a>
+  </nav>
+  <a class="site-header__lang" href="/en/resources/" hreflang="en" rel="alternate">English</a>
+  <button class="site-header__toggle" type="button" aria-label="메뉴" aria-controls="site-menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</div></header>
+<script>
+(function () {
+  var hdr = document.querySelector('.site-header');
+  var btn = hdr && hdr.querySelector('.site-header__toggle');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var open = hdr.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
+</script>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">KOSAC Lexicon</h1>
+  </header>
+
+  <div class="post-content">
+    <p><strong>KOSAC 감정 사전</strong>(Korean Sentiment Lexicon)은 <strong>KOSAC</strong>(KOrean Sentiment Analysis
+Corpus)에서 도출한 형태소 단위 한국어 감정 사전입니다. KOSAC 자체는 세종 구문분석
+말뭉치의 신문기사 332건·7,713문장에 KSML(Shin et al., 2012) 주석 체계로 감정 표현을
+주석한 <strong>코퍼스</strong>이고, 이 사전은 그 코퍼스의 핵심 주관 표현(Seed)에서 어휘 차원의 감정
+정보를 끌어내어 한국어 감정 분석에 폭넓게 쓸 수 있게 한 <strong>파생 자원</strong>입니다.</p>
+
+<h2 id="구축-방법">구축 방법</h2>
+
+<p>표제어는 Seed에서 추출한 형태소 N-gram입니다. 한 Seed가 다른 Seed를 포함할 때는
+상위 Seed가 하위 Seed를 인용·부정·강조하며 감정값을 바꿀 수 있으므로, 감정값의 일관성을
+위해 <strong>다른 Seed와 겹치지 않는 최하위 Seed의 형태소만</strong> 사용했습니다. 비(非)한글 문자나
+문장부호가 포함된 것을 제외하고 가능한 모든 형태소 N-gram을 추출했습니다.</p>
+
+<ul>
+  <li>표제어 <strong>16,362개</strong> — unigram 3,476 · bigram 6,579 · trigram 6,307</li>
+  <li>의미 자질별 CSV <strong>6개 파일</strong>(<code class="language-plaintext highlighter-rouge">lexicon.zip</code>). 각 행은 한 N-gram의 감정 특성:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">ngram</code> — N-gram 표제어를 이루는 형태소</li>
+      <li><code class="language-plaintext highlighter-rouge">freq</code> — 해당 N-gram을 포함한 Seed의 수</li>
+      <li>(의미 자질값) — 그 N-gram을 포함한 Seed 중 해당 값을 가진 비율</li>
+      <li><code class="language-plaintext highlighter-rouge">max.value</code> — 비율이 가장 높은 값의 이름</li>
+      <li><code class="language-plaintext highlighter-rouge">max.prop</code> — 그 최고 비율의 수치</li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="정보">정보</h2>
+
+<ul>
+  <li><strong>유형</strong>: 감정 사전(lexicon) — KOSAC 코퍼스 파생 자원</li>
+  <li><strong>언어</strong>: 한국어</li>
+  <li><strong>저장소</strong>: <a href="https://github.com/snunlp/KOSAC">github.com/snunlp/KOSAC</a> (<code class="language-plaintext highlighter-rouge">lexicon/</code>)</li>
+</ul>
+
+<h2 id="인용">인용</h2>
+
+<p>KOSAC 코퍼스를 사용하시는 경우 다음을 인용해 주세요.</p>
+
+<div class="language-bibtex highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nc">@article</span><span class="p">{</span><span class="nl">kosaccorpus</span><span class="p">,</span>
+  <span class="na">title</span>   <span class="p">=</span> <span class="s">{KOSAC(Korean Sentiment Analysis Corpus): 한국어 감정 및 의견 분석 코퍼스}</span><span class="p">,</span>
+  <span class="na">author</span>  <span class="p">=</span> <span class="s">{김문형 and 장하연 and 조유미 and 신효필}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Information and Computation}</span><span class="p">,</span>
+  <span class="na">year</span>    <span class="p">=</span> <span class="s">{2013}</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">kosacguideline</span><span class="p">,</span>
+  <span class="na">title</span>     <span class="p">=</span> <span class="s">{Annotation Scheme for Constructing Sentiment Corpus in Korean}</span><span class="p">,</span>
+  <span class="na">author</span>    <span class="p">=</span> <span class="s">{Shin, Hyopil and Kim, Munhyong and Jo, Yu-Mi and Jang, Hayeon and Cattle, Andrew}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the 26th Pacific Asia Conference on Language, Information, and Computation (PACLIC 26)}</span><span class="p">,</span>
+  <span class="na">year</span>      <span class="p">=</span> <span class="s">{2012}</span><span class="p">,</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+  </div>
+
+</article>
+
+      </div>
+    </main><footer class="site-footer"><div class="site-footer__inner">
+  <div class="site-footer__brand">달과 고기를 구별하기</div>
+  <nav class="site-footer__nav">
+    <a href="/ko/">홈</a>
+    <a href="/ko/research/">연구</a>
+    <a href="/ko/resources/">자료</a>
+    <a href="/ko/teaching/">강의</a>
+    <a href="/ko/about/">소개</a>
+  </nav>
+  <div class="site-footer__meta">
+    © 2026 박수민 · <a href="mailto:mam3b@snu.ac.kr">mam3b@snu.ac.kr</a>
+  </div>
+</div></footer>
+</body>
+
+</html>
